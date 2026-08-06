@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://karthees-m.github.io/My-Portfolio/">
+  <a href="https://karthees-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   &nbsp;
