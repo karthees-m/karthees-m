@@ -20,9 +20,23 @@
 
 ## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/karthees-m/karthees-m/main/about-banner.svg" alt="About Kartheeswaran M"/>
-</p>
+🎓 **B.Sc Information Technology Student**
+
+🏫 JP College of Arts and Science, Tenkasi
+
+📍 Tamil Nadu, India
+
+💼 Passionate Full Stack Web Developer
+
+🤖 AI Enthusiast
+
+🌱 Currently Learning: Advanced MERN Stack & AI Integration
+
+💬 Languages: Tamil • English
+
+⚡ Building responsive web applications with modern technologies.
+
+🎯 Goal: Become a Software Engineer & Build AI-powered Products.
 
 ---
 
