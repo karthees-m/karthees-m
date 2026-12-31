@@ -21,7 +21,7 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/karthees-m/karthees-m/main/assets/about-banner.svg" alt="About Kartheeswaran M"/>
+  <img src="https://raw.githubusercontent.com/karthees-m/karthees-m/main/about-banner.svg" alt="About Kartheeswaran M"/>
 </p>
 
 ---
